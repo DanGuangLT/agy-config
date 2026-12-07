@@ -5,9 +5,9 @@
   "design": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
   "engineering": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
   "gemini-api": "2.9.0",
-  "graphify": "0.9.120",
-  "mattpocock-skills": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+  "graphify": "0.9.127",
+  "mattpocock-skills": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
   "modern-web-guidance-plugin": "1.0.2",
   "superpowers": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "vercel-labs-skills": "57217cf86ba38148a57af9e90d14a4c049558330"
+  "vercel-labs-skills": "c42faffc237cc4107f4ba9bdd04d128e24eb04e0"
 }
