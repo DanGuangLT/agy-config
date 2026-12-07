@@ -52,5 +52,14 @@
       "vercel-plugin"
     ],
     "type": "marketplace"
+  },
+  {
+    "id": "google-developer-knowledge",
+    "marketplace": "antigravity-plugins-official",
+    "plugin": "google-developer-knowledge",
+    "provides": [
+      "google-developer-knowledge"
+    ],
+    "type": "marketplace"
   }
 ]
