@@ -61,5 +61,14 @@
       "google-developer-knowledge"
     ],
     "type": "marketplace"
+  },
+  {
+    "id": "google-antigravity-sdk",
+    "marketplace": "antigravity-plugins-official",
+    "plugin": "google-antigravity-sdk",
+    "provides": [
+      "google-antigravity-sdk"
+    ],
+    "type": "marketplace"
   }
 ]
