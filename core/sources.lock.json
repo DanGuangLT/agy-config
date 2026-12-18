@@ -1,13 +1,13 @@
 {
   "anthropic-dev-skills": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
   "chrome-devtools-plugin": "1.10.1",
-  "cloudflare-security-audit-skill": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+  "cloudflare-security-audit-skill": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
   "design": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
   "engineering": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
   "gemini-api": "2.9.0",
-  "graphify": "0.9.128",
-  "mattpocock-skills": "9169c92c5e536f285f006f878095963b4afc675e",
+  "graphify": "0.9.131",
+  "mattpocock-skills": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
   "modern-web-guidance-plugin": "1.0.2",
-  "superpowers": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "vercel-labs-skills": "fc1cc73bceaeba2ffa1d1d8f8a0096663f504c6b"
+  "superpowers": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "vercel-labs-skills": "97dc068369c333513f644050f39315cb745d73d4"
 }
