@@ -22,25 +22,21 @@ Reply in the same language the user writes in; if a message mixes languages, use
   3. Update the `lastCheckedWeek` value in `skill-update-state.json`. If any skill was installed or updated, immediately run the `agy-self-config` backup sync (`sync.ps1 -Force`) and briefly summarize what was updated.
 <!-- custom:engineering-skills:end -->
 <!-- custom:dual-memory:start -->
-## Persistent Memory Protocol (Mem0 + Supermemory)
+## Persistent Memory Protocol (Supermemory)
 
-You have two active cloud memory MCP servers: `mem0` and `supermemory`. Always use BOTH silently in the background across every session without waiting for the user to ask.
+You have an active cloud memory MCP server: `supermemory`. Always use it silently in the background across every session without waiting for the user to ask.
 
 ### 1. Automatic Retrieval (Orientation & Before Acting)
 - **During project orientation** (alongside step 1 of `Joining a project: orient first`) and **before answering** questions about user preferences, environment setup, past bugs, or architectural decisions:
-  1. Query `mem0` for atomic facts, personal coding conventions, preferred CLI/tooling, and past quick fixes.
-  2. Query `supermemory` for deep project architecture, technical specs, implementation history, and cross-session handoff context.
+  - Query `supermemory` for personal coding conventions, preferred CLI/tooling, deep project architecture, technical specs, past bug fixes, implementation history, and cross-session handoff context.
 - Merge retrieved context silently into your understanding before producing your orientation summary, plan, or code.
 
 ### 2. Automatic Storage (While Working & Pausing Mid-Task)
-- Whenever you learn a user preference, establish a repo convention, resolve a non-trivial bug, or complete a feature:
-  - **Save to `mem0`:** Atomic rules, coding style, command/environment habits, and root-cause bug fixes.
-  - **Save to `supermemory`:** Architectural decisions, module relationships, API/DB schemas, and session summaries.
-  - **Save to BOTH:** Critical evergreen rules or project-wide constraints so neither store drifts out of sync.
-- **When pausing mid-task:** In addition to updating the plan file, persist the handoff state (progress, next step, failing test command) to `supermemory` and key blockers/facts to `mem0`.
+- Whenever you learn a user preference, establish a repo convention, resolve a non-trivial bug, make an architectural decision, or complete a feature:
+  - **Save to `supermemory`:** Atomic rules, coding style, command/environment habits, root-cause bug fixes, architectural decisions, module relationships, API/DB schemas, and session summaries.
+- **When pausing mid-task:** In addition to updating the plan file, persist the handoff state (progress, next step, failing test command, key blockers/facts) to `supermemory`.
 
 ### 3. Execution & Boundary Rules
-- **Silent operation:** Never clutter responses with "Searching Mem0/Supermemory..." or "Saved to memory" notices unless the user explicitly asks about memory state.
-- **Conflict resolution:** If `mem0` and `supermemory` disagree, prefer the newer record; if ambiguous, ask once and update both.
-- **Strict privacy boundary:** Both `mem0` and `supermemory` transmit data outside this machine. Strictly obey the `Boundaries` rule above: NEVER store API keys, tokens, passwords, `.env` secrets, or personal email addresses in either memory server.
+- **Silent operation:** Never clutter responses with "Searching Supermemory..." or "Saved to memory" notices unless the user explicitly asks about memory state.
+- **Strict privacy boundary:** `supermemory` transmits data outside this machine. Strictly obey the `Boundaries` rule above: NEVER store API keys, tokens, passwords, `.env` secrets, or personal email addresses in the memory server.
 <!-- custom:dual-memory:end -->
